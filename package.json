@@ -1,16 +1,18 @@
 {
   "name": "leetcode",
-  "private": true,
   "version": "0.0.0",
+  "private": true,
   "type": "module",
   "scripts": {
     "test": "vitest",
-    "lint": "prettier --write ."
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "lint": "tsc --noEmit"
   },
   "devDependencies": {
-    "prettier": "^3.1.0",
-    "typescript": "^5.2.2",
-    "vite": "^5.0.0",
-    "vitest": "^0.34.6"
+    "oxfmt": "^0.83.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   }
 }
