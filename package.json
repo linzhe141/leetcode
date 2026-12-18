@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "vitest",
+    "test": "vitest run",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "lint": "tsc --noEmit"
